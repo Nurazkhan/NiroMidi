@@ -1,7 +1,7 @@
 # NiroMIDI board
 The board that makes music come true. Learn, make and muse!
 [![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/Nurazkhan/NiroMidi/tree/main/pcb/NiroMidi) 
-![Niropad](assets/niropadBuild.jpg)
+![NiroMidi](assets/3D.png)
 
 
 ## Features
@@ -16,14 +16,14 @@ The board that makes music come true. Learn, make and muse!
 
 ## CAD Model
 3D model consists from 4 type of things: bottom part enclosure, top part enclosure, piano keys and knobs.
-![NiroPad](<assets/3D.png.png>)
+![NiroMidi](<assets/3D.png>)
 
 
 
 ## PCB
-![NiroPad](<assets/PCB_schema.png>)
+![NiroMidi](<assets/PCB_schema.png>)
 Schematic was made in KiCad.
-![NiroPad](<assets/PCB_route.png>)
+![NiroMidi](<assets/PCB_route.png>)
 PCB routing was also made in KiCad Software. Footprints for keys were imported from recommended resources; you can also find [it]([url](https://github.com/sszczep/kicad-libraries)).
 
 ## Firmware Overview
