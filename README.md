@@ -14,25 +14,26 @@ The board that makes music come true. Learn, make and muse!
 * RPI Pico devboard is the big brain of the project
 * Custom PCB and of course Custom 3D
 
-## CAD Model
-3D model consists from 4 type of things: bottom part enclosure, top part enclosure, piano keys and knobs.
-![NiroMidi](<assets/3D.png>)
-
-
-
 ## PCB
 ![NiroMidi](<assets/PCB_schema.png>)
 Schematic was made in KiCad.
 ![NiroMidi](<assets/PCB_route.png>)
 PCB routing was also made in KiCad Software. Footprints for keys were imported from recommended resources; you can also find [it]([url](https://github.com/sszczep/kicad-libraries)).
+![NiroMidi](<assets/3D_openEnclosure.png.png>)
+
+## CAD Model
+3D model consists from 4 type of things: bottom part enclosure, top part enclosure, piano keys and knobs.
+![NiroMidi](<assets/3D.png>)
 
 ## Firmware Overview
---- still in progress ---
-Planning to add
-- keys to sound
-- multiple modes
-- glow key to repeat and learn
-- guess the note game (hear sound and try to guess which key is that)
+Firmware written using CircuitPython
+> first install your board .uf2 file and uplaod it to the board. https://circuitpython.org/downloads
+Current functions:
+Control sound Octave using first encoder and velocity using second encoder.
+Display the octave and velocity values.
+USB_MIDI implemented.
+*Glow after press of piano key implemented*
+
 
 
 ## BOM
