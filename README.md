@@ -28,11 +28,12 @@ PCB routing was also made in KiCad Software. Footprints for keys were imported f
 ## Firmware Overview
 Firmware written using CircuitPython
 > first install your board .uf2 file and uplaod it to the board. https://circuitpython.org/downloads
-Current functions:
-Control sound Octave using first encoder and velocity using second encoder.
-Display the octave and velocity values.
-USB_MIDI implemented.
-*Glow after press of piano key implemented*
+
+Current firmware functions
+* Control sound Octave using first encoder and velocity using second encoder.
+* Display the octave and velocity values.
+* USB_MIDI implemented.
+* *Glow after press of piano key implemented*
 
 
 
