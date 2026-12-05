@@ -28,6 +28,11 @@ PCB routing was also made in KiCad Software. Footprints for keys were imported f
 
 ## Firmware Overview
 --- still in progress ---
+Planning to add
+- keys to sound
+- multiple modes
+- glow key to repeat and learn
+- guess the note game (hear sound and try to guess which key is that)
 
 
 ## BOM
@@ -48,3 +53,4 @@ PCB routing was also made in KiCad Software. Footprints for keys were imported f
 
 Thank you!
 #hackClub
+
